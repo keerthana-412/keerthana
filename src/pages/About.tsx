@@ -117,8 +117,8 @@ export const About: React.FC = () => {
                   <a href="tel:+916382893325" className="flex items-center gap-2 hover:text-secondary transition-colors">
                     <Phone className="w-4 h-4 text-secondary" /> +91 6382893325
                   </a>
-                  <a href="https://linkedin.com/in/keerthana-j-322039327" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-tertiary transition-colors">
-                    <Linkedin className="w-4 h-4 text-tertiary" /> keerthana-j-322039327
+                  <a href="https://www.linkedin.com/in/keerthanaoff" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                    <Linkedin className="w-4 h-4 text-primary" /> keerthanaoff
                   </a>
                 </div>
 
@@ -131,7 +131,7 @@ export const About: React.FC = () => {
                     IPFS Resume CID
                   </button>
                   <a 
-                    href="https://linkedin.com/in/keerthana-j-322039327"
+                    href="https://www.linkedin.com/in/keerthanaoff"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-5 py-2 bg-surface-container-high/60 hover:bg-surface-container-highest border border-white/10 rounded-full font-label-mono text-xs text-on-surface transition-colors cursor-pointer flex items-center gap-1.5"

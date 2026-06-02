@@ -91,7 +91,7 @@ export const Contact: React.FC = () => {
 
         {/* LinkedIn */}
         <a 
-          href="https://linkedin.com/in/keerthana-j-322039327" 
+          href="https://www.linkedin.com/in/keerthanaoff" 
           target="_blank" 
           rel="noopener noreferrer" 
           className="group block h-full"
@@ -102,7 +102,7 @@ export const Contact: React.FC = () => {
             </div>
             <div className="mt-6">
               <p className="font-label-mono text-[9px] text-on-surface-variant uppercase tracking-widest">LinkedIn Identity</p>
-              <p className="text-sm text-on-surface font-semibold mt-1 truncate group-hover:text-tertiary transition-colors">keerthana-j-322039327</p>
+              <p className="text-sm text-on-surface font-semibold mt-1 truncate group-hover:text-tertiary transition-colors">keerthanaoff</p>
             </div>
           </GlassCard>
         </a>
