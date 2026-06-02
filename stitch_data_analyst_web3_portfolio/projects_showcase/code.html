@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Synthetica - Projects Showcase</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&amp;family=DM+Serif+Display&amp;family=DM+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#291800",
+                      "on-tertiary": "#452b00",
+                      "surface-tint": "#c0c1ff",
+                      "surface-container-high": "#292932",
+                      "on-secondary-fixed": "#00210d",
+                      "secondary-fixed-dim": "#4ce086",
+                      "tertiary-container": "#9d6600",
+                      "secondary-fixed": "#6dfda0",
+                      "surface-bright": "#393842",
+                      "primary-fixed": "#e1e0ff",
+                      "inverse-primary": "#474adb",
+                      "error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#633f00",
+                      "surface-container-lowest": "#0d0d16",
+                      "on-primary-fixed": "#05006c",
+                      "inverse-on-surface": "#303039",
+                      "on-surface-variant": "#c6c5d7",
+                      "on-secondary-container": "#003e1d",
+                      "tertiary-fixed-dim": "#ffb955",
+                      "inverse-surface": "#e4e1ed",
+                      "on-surface": "#e4e1ed",
+                      "primary-container": "#5b5fef",
+                      "surface-container-highest": "#34343d",
+                      "on-background": "#e4e1ed",
+                      "secondary-container": "#00b561",
+                      "on-primary-fixed-variant": "#2c2cc3",
+                      "on-secondary-fixed-variant": "#005229",
+                      "on-primary-container": "#f9f6ff",
+                      "background": "#13131b",
+                      "surface-container": "#1f1f28",
+                      "outline-variant": "#464555",
+                      "primary-fixed-dim": "#c0c1ff",
+                      "secondary": "#4ce086",
+                      "error": "#ffb4ab",
+                      "outline": "#908fa0",
+                      "surface-dim": "#13131b",
+                      "tertiary": "#ffb955",
+                      "on-error-container": "#ffdad6",
+                      "on-tertiary-container": "#fff6ef",
+                      "on-secondary": "#00391a",
+                      "surface": "#13131b",
+                      "primary": "#c0c1ff",
+                      "on-error": "#690005",
+                      "surface-variant": "#34343d",
+                      "tertiary-fixed": "#ffddb4",
+                      "surface-container-low": "#1b1b23",
+                      "on-primary": "#0e00aa"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "margin-mobile": "16px",
+                      "xl": "80px",
+                      "lg": "48px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "sm": "12px",
+                      "xs": "4px",
+                      "md": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg": ["DM Sans"],
+                      "body-lg": ["DM Sans"],
+                      "headline-lg-mobile": ["DM Sans"],
+                      "body-md": ["DM Sans"],
+                      "display-lg": ["DM Serif Display"],
+                      "display-md": ["DM Serif Display"],
+                      "label-sm": ["DM Sans"],
+                      "label-mono": ["DM Mono"]
+              },
+              "fontSize": {
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "display-md": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                      "label-mono": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body {
+            background-color: #13131b;
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(240, 100%, 70%, 0.1) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, hsla(240, 100%, 70%, 0.05) 0px, transparent 50%);
+            background-attachment: fixed;
+            color: #e4e1ed;
+        }
+        
+        .glass-card {
+            background: rgba(41, 41, 50, 0.4);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .glass-nav {
+            background: rgba(31, 31, 40, 0.6);
+            backdrop-filter: blur(32px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .filter-btn.active {
+            background: rgba(192, 193, 255, 0.1);
+            border-color: rgba(192, 193, 255, 0.5);
+            color: #c0c1ff;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-md py-sm rounded-full max-w-[1440px] mx-auto mt-base shadow-2xl glass-nav">
+<div class="flex items-center gap-md">
+<span class="font-display-md text-display-md text-primary tracking-tight">Synthetica</span>
+</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Portfolio</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Case Studies</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Data Tools</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">About</a>
+</div>
+<div class="flex items-center gap-sm">
+<button class="bg-primary text-on-primary font-label-mono text-label-mono px-sm py-xs rounded-full hover:bg-primary-fixed transition-colors">Connect ENS</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-white/20">
+<img alt="ENS Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDttAcSoY9ZgSwukojpP06aLW1egMYCpnA1Ow7g5JI1ccu_n47AVd4GbaXVv5lQ1T0-5uGEZMmCJS3TKhmzC9xMwS4aKtjE2JIGysC4vLTTgvbvaLjQHjSqLJGSf-NFa2l043QfAXA_JdhwSQ_xZu9upKCCe_TNzZsD304G0FXycPMVV3kHPEcCXYnp0gFHEdxpP9WT7eIfZRK580d2XBLHKlEjlE6VVSXxd0xAVcaWKUO4RidmuXaLZeUuU7mWQcD0M32WLC8xv5c"/>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-[120px] pb-xl px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto w-full">
+<!-- Header -->
+<header class="mb-lg">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-sm">Project Showcase</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">A curated collection of data engineering, machine learning, and advanced analytics implementations.</p>
+</header>
+<!-- Filters -->
+<div class="flex flex-wrap gap-sm mb-lg">
+<button class="filter-btn active px-md py-xs rounded-full border border-outline-variant/30 font-label-mono text-label-mono text-on-surface transition-all">All</button>
+<button class="filter-btn px-md py-xs rounded-full border border-outline-variant/30 font-label-mono text-label-mono text-on-surface transition-all hover:border-primary/50 hover:text-primary">SQL</button>
+<button class="filter-btn px-md py-xs rounded-full border border-outline-variant/30 font-label-mono text-label-mono text-on-surface transition-all hover:border-primary/50 hover:text-primary">Python</button>
+<button class="filter-btn px-md py-xs rounded-full border border-outline-variant/30 font-label-mono text-label-mono text-on-surface transition-all hover:border-primary/50 hover:text-primary">ML</button>
+<button class="filter-btn px-md py-xs rounded-full border border-outline-variant/30 font-label-mono text-label-mono text-on-surface transition-all hover:border-primary/50 hover:text-primary">Web3</button>
+<button class="filter-btn px-md py-xs rounded-full border border-outline-variant/30 font-label-mono text-label-mono text-on-surface transition-all hover:border-primary/50 hover:text-primary">Viz</button>
+</div>
+<!-- Masonry Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<article class="glass-card rounded-xl overflow-hidden group cursor-pointer transition-transform duration-300 hover:-translate-y-1">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated data visualization dashboard displayed on a high-resolution dark mode screen. Glowing neon lines plot sales performance metrics against a deep charcoal background. The aesthetic is modern, analytical, and highly technical, fitting a professional Web3 portfolio context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiivPwXh7jdBVMJmUxWz2F7_CdsksPkX3LA7unud7FpYhYxBTSMebOmfSc4CdlQD9JRRXKWR8m54Msu7o0mLSxyZbV7GTc5pujtj2QsGJjTUEF2ds2pd8XmsNbE_IFkvM3XmxkSdyEPvQRH2DseoE1BsexCP32dfE8xsAL23_1cthLXVSk4ARfP4HE92j2PdQ3wpLunwhGKJFnKbvgW8hkIfP8PS0i3ODKqbdFOuZwywmJopvK3IkymSHjRrt-_mtj46_ioP7c3Jw"/>
+<div class="absolute top-sm right-sm bg-surface-container-high/80 backdrop-blur-md px-sm py-xs rounded border border-white/10">
+<span class="font-label-sm text-label-sm text-tertiary">Advanced</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-xs">Sales Performance Dashboard</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Real-time ETL pipeline feeding a React-based interactive visualization suite for enterprise sales metrics.</p>
+<div class="flex flex-wrap gap-xs">
+<span class="px-sm py-xs rounded bg-surface-variant border border-white/5 font-label-mono text-[10px] text-on-surface">PostgreSQL</span>
+<span class="px-sm py-xs rounded bg-surface-variant border border-white/5 font-label-mono text-[10px] text-on-surface">D3.js</span>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="glass-card rounded-xl overflow-hidden group cursor-pointer transition-transform duration-300 hover:-translate-y-1">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Abstract representation of blockchain network nodes connected by glowing ethereal blue and purple lines on a dark obsidian background. Data packets flow like light through the connections. The visual conveys advanced Web3 on-chain analytics and decentralized technology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqRRzBQ2dyJ0yuvCuJP0Jf5tcgwVTC0tC8ZTo00g2UgfPYuwyVraQg9CX3sfkMYuNytDwz8TWbZGyhG2zNVaLJurt_N7U1wjS1PGnPqfWGuQMLLAV962zQF-kLnpLYEw9NOX_JpTcGS8DwB6DzhOmru4M4LGdtUU3M-YQTcEwmIFlnZKwxIeSAXgtpGwLHEkSzcAJ69CANSYWkaSNfVmV5WRLStK2AwIFdYVDKfbm-6eMH_pk4DOjfhfPMKo6rqtrEQYuLzlWwPVc"/>
+<div class="absolute top-sm right-sm bg-surface-container-high/80 backdrop-blur-md px-sm py-xs rounded border border-white/10">
+<span class="font-label-sm text-label-sm text-secondary">Intermediate</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-xs">Web3 On-chain Analytics</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Graph neural network model predicting transaction volume anomalies across Ethereum L2 networks.</p>
+<div class="flex flex-wrap gap-xs">
+<span class="px-sm py-xs rounded bg-surface-variant border border-white/5 font-label-mono text-[10px] text-on-surface">Python</span>
+<span class="px-sm py-xs rounded bg-surface-variant border border-white/5 font-label-mono text-[10px] text-on-surface">PyTorch</span>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="glass-card rounded-xl overflow-hidden group cursor-pointer transition-transform duration-300 hover:-translate-y-1 md:col-span-2 lg:col-span-1">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, modern machine learning predictive model interface showing a wireframe mesh transforming into solid data points. The color palette features deep space blacks contrasted with vivid primary indigo and subtle mint green accents. The scene looks like a high-tech command center interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS_m1TYjqlEDX6yXaWqUDgkNSWNH0ca7A9m4QDg7LY7XmrqpHaLcfu9cuYd3Z5ATDzMUZCeDtH32jOZuSB7aGUWlFxa6qpWzPzaRIkMI-H2Qzd-3ys1iZfNSmLiqfJhT6a66ECzugFduTWn-1arhtdhDxUeZPnu6YHMZi2iCsGymujNqtEHtvkWmOqQXAEwkSAycU0hyX0JLpqYrvHfuKOg1MXEqkLjRxc6kXobdOthlLm2-wc2E0enCb4QOxjvwWuRcEuK_9uzYw"/>
+<div class="absolute top-sm right-sm bg-surface-container-high/80 backdrop-blur-md px-sm py-xs rounded border border-white/10">
+<span class="font-label-sm text-label-sm text-tertiary">Advanced</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-xs">Customer Churn Predictor</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Random Forest ensemble model integrated with a Flask API to provide real-time risk assessment scores.</p>
+<div class="flex flex-wrap gap-xs">
+<span class="px-sm py-xs rounded bg-surface-variant border border-white/5 font-label-mono text-[10px] text-on-surface">Scikit-Learn</span>
+<span class="px-sm py-xs rounded bg-surface-variant border border-white/5 font-label-mono text-[10px] text-on-surface">Flask</span>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-lg px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-md bg-background/80 backdrop-blur-xl border-t border-outline-variant/30 mt-auto">
+<div class="font-label-mono text-label-mono text-on-surface-variant">
+            2024 Synthetica Analyst • Nodes via IPFS
+        </div>
+<div class="flex gap-md font-label-mono text-label-mono">
+<a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-opacity opacity-80 hover:opacity-100" href="#">analyst.eth</a>
+<a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-opacity opacity-80 hover:opacity-100" href="#">Data Source</a>
+<a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-opacity opacity-80 hover:opacity-100" href="#">Privacy</a>
+<span class="text-secondary flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(76,224,134,0.6)]"></span>
+                Network Status: Live
+            </span>
+</div>
+</footer>
+<script>
+        // Simple filter interaction for demo
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+    </script>
+</body></html>

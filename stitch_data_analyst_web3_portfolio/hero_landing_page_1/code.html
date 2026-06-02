@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Data Analyst Portfolio - Hero</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&amp;family=DM+Serif+Display&amp;family=DM+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration (Provided) -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#291800",
+                      "on-tertiary": "#452b00",
+                      "surface-tint": "#c0c1ff",
+                      "surface-container-high": "#292932",
+                      "on-secondary-fixed": "#00210d",
+                      "secondary-fixed-dim": "#4ce086",
+                      "tertiary-container": "#9d6600",
+                      "secondary-fixed": "#6dfda0",
+                      "surface-bright": "#393842",
+                      "primary-fixed": "#e1e0ff",
+                      "inverse-primary": "#474adb",
+                      "error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#633f00",
+                      "surface-container-lowest": "#0d0d16",
+                      "on-primary-fixed": "#05006c",
+                      "inverse-on-surface": "#303039",
+                      "on-surface-variant": "#c6c5d7",
+                      "on-secondary-container": "#003e1d",
+                      "tertiary-fixed-dim": "#ffb955",
+                      "inverse-surface": "#e4e1ed",
+                      "on-surface": "#e4e1ed",
+                      "primary-container": "#5b5fef",
+                      "surface-container-highest": "#34343d",
+                      "on-background": "#e4e1ed",
+                      "secondary-container": "#00b561",
+                      "on-primary-fixed-variant": "#2c2cc3",
+                      "on-secondary-fixed-variant": "#005229",
+                      "on-primary-container": "#f9f6ff",
+                      "background": "#13131b",
+                      "surface-container": "#1f1f28",
+                      "outline-variant": "#464555",
+                      "primary-fixed-dim": "#c0c1ff",
+                      "secondary": "#4ce086",
+                      "error": "#ffb4ab",
+                      "outline": "#908fa0",
+                      "surface-dim": "#13131b",
+                      "tertiary": "#ffb955",
+                      "on-error-container": "#ffdad6",
+                      "on-tertiary-container": "#fff6ef",
+                      "on-secondary": "#00391a",
+                      "surface": "#13131b",
+                      "primary": "#c0c1ff",
+                      "on-error": "#690005",
+                      "surface-variant": "#34343d",
+                      "tertiary-fixed": "#ffddb4",
+                      "surface-container-low": "#1b1b23",
+                      "on-primary": "#0e00aa"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "margin-mobile": "16px",
+                      "xl": "80px",
+                      "lg": "48px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "sm": "12px",
+                      "xs": "4px",
+                      "md": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "DM Sans"
+                      ],
+                      "body-lg": [
+                              "DM Sans"
+                      ],
+                      "headline-lg-mobile": [
+                              "DM Sans"
+                      ],
+                      "body-md": [
+                              "DM Sans"
+                      ],
+                      "display-lg": [
+                              "DM Serif Display"
+                      ],
+                      "display-md": [
+                              "DM Serif Display"
+                      ],
+                      "label-sm": [
+                              "DM Sans"
+                      ],
+                      "label-mono": [
+                              "DM Mono"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-md": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-mono": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        /* Custom Mesh Gradient Background for Depth */
+        body {
+            background-color: #13131b;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(91, 95, 239, 0.15), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(76, 224, 134, 0.1), transparent 25%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        /* Animated typing cursor */
+        .cursor::after {
+            content: '|';
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* Subtle floating animation */
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Particle network canvas */
+        #particle-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            opacity: 0.6;
+            pointer-events: none;
+        }
+
+        /* Glass component border (1px solid white/10) */
+        .glass-stroke {
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="text-on-background font-body-md bg-background min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Particle Background Canvas -->
+<canvas id="particle-canvas"></canvas>
+<!-- Shared Component: TopNavBar -->
+<!-- Applying style commands directly from JSON -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-md py-sm bg-surface-container/60 backdrop-blur-[32px] rounded-full max-w-[1440px] mx-auto mt-base border border-white/10 shadow-2xl transition-transform duration-300">
+<!-- Brand -->
+<a class="font-display-md text-headline-lg text-primary tracking-tight px-md transition-opacity hover:opacity-80" href="#">
+            Synthetica
+        </a>
+<!-- Navigation Links (Hidden on Mobile, Flex on MD) -->
+<div class="hidden md:flex items-center gap-lg">
+<!-- Active State: 'Portfolio' -->
+<a class="text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">
+                Portfolio
+            </a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">
+                Case Studies
+            </a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">
+                Data Tools
+            </a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">
+                About
+            </a>
+</div>
+<!-- Trailing Action & Avatar -->
+<div class="flex items-center gap-sm px-md">
+<button class="hidden md:inline-flex items-center justify-center bg-primary-container/20 text-primary border border-primary/30 px-sm py-xs rounded-full font-label-mono text-label-mono hover:bg-primary-container/40 transition-colors">
+<span class="w-2 h-2 rounded-full bg-secondary mr-2"></span>
+                Connect ENS
+            </button>
+<div class="w-10 h-10 rounded-full bg-surface-bright glass-stroke overflow-hidden cursor-pointer hover:ring-2 ring-primary transition-all">
+<img alt="ENS Avatar" class="w-full h-full object-cover" data-alt="A futuristic geometric avatar portrait featuring vibrant neon indigo and mint green intersecting planes in a deep slate void. Highly detailed, glossy acrylic texture, resembling a premium digital identity asset for a Web3 profile, illuminated by cinematic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8ek0gbwM0ZRqyD8PvTg4jl1EXRRiMjI18oxlWZG4lceGPL0rywe4x2nGsBPlGQaDTCqMV5iwHyTRXRD7pvdxfkZPqn3q2p-1JR9_bFe6_o7rYcsiTOTw5s7Cc9ZH4ZvMn2vNUTO5a8BWSHziE8xFIZ5SyD_QfLi0S6-9OWFLlm0n-hNg6ZvP7gmSjByZQo_x14ndeZOjvuf2vQTnfrEsnVmftLpAHU1-IvTQu98z-Dq2uVJpov31CvXJUTCvvG6BReMp-1PxtYvw"/>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-xs">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Hero Section -->
+<main class="flex-grow flex flex-col justify-center items-center px-margin-mobile md:px-margin-desktop hero-content min-h-[921px]">
+<!-- Center Content Container -->
+<div class="max-w-4xl w-full text-center mt-xl md:mt-24 space-y-md">
+<!-- Badge / Status -->
+<div class="inline-flex items-center gap-2 px-md py-xs rounded-full bg-surface-container/40 backdrop-blur-md glass-stroke mb-sm float-anim">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-mono text-label-mono text-secondary">Network Status: Live • analyst.eth</span>
+</div>
+<!-- Typography Header -->
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight mb-xs">
+                Turning Data into <br class="hidden md:block"/>
+<span class="text-primary italic">Strategy</span>.
+            </h1>
+<!-- Typewriter Role -->
+<h2 class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto h-[40px] flex items-center justify-center">
+                I am a <span class="font-bold text-on-surface ml-1 cursor" id="typewriter"></span>
+</h2>
+<!-- Glassmorphism Stats Cards (Bento-lite) -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-sm md:gap-md mt-lg max-w-3xl mx-auto">
+<div class="bg-surface-container/40 backdrop-blur-[20px] rounded-lg p-sm glass-stroke text-left hover:bg-surface-container/60 transition-colors">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Queries Run</p>
+<p class="font-headline-lg text-headline-lg text-on-surface mt-1">2.4M+</p>
+</div>
+<div class="bg-surface-container/40 backdrop-blur-[20px] rounded-lg p-sm glass-stroke text-left hover:bg-surface-container/60 transition-colors">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Dashboards</p>
+<p class="font-headline-lg text-headline-lg text-on-surface mt-1">45</p>
+</div>
+<div class="bg-surface-container/40 backdrop-blur-[20px] rounded-lg p-sm glass-stroke text-left hover:bg-surface-container/60 transition-colors">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Pipelines</p>
+<p class="font-headline-lg text-headline-lg text-on-surface mt-1">12</p>
+</div>
+<div class="bg-surface-container/40 backdrop-blur-[20px] rounded-lg p-sm glass-stroke text-left hover:bg-surface-container/60 transition-colors">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Uptime</p>
+<p class="font-headline-lg text-headline-lg text-secondary mt-1">99.9%</p>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-md mt-lg">
+<!-- Primary Button -->
+<a class="w-full sm:w-auto inline-flex items-center justify-center px-lg py-sm bg-primary-container text-on-primary-container rounded-lg font-body-md text-body-md font-bold hover:bg-inverse-primary transition-colors shadow-lg shadow-primary-container/20" href="#projects">
+                    View Projects
+                    <span class="material-symbols-outlined ml-2 text-[20px]">arrow_forward</span>
+</a>
+<!-- Secondary Glass Button -->
+<a class="w-full sm:w-auto inline-flex items-center justify-center px-lg py-sm bg-surface-container/30 backdrop-blur-md text-on-surface rounded-lg font-body-md text-body-md border border-outline-variant hover:bg-surface-container/60 transition-colors" href="#resume">
+                    Download Resume
+                    <span class="material-symbols-outlined ml-2 text-[20px]">download</span>
+</a>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center opacity-50 animate-bounce">
+<span class="font-label-mono text-[10px] text-on-surface-variant uppercase tracking-widest mb-1">Scroll</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">keyboard_arrow_down</span>
+</div>
+</main>
+<!-- Shared Component: Footer -->
+<footer class="w-full py-lg px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-md bg-background/80 backdrop-blur-xl border-t border-outline-variant/30 relative z-20">
+<div class="font-display-md text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Synthetica
+        </div>
+<div class="text-on-surface-variant font-label-mono text-label-mono opacity-80 hover:opacity-100 transition-opacity text-center md:text-left">
+            2024 Synthetica Analyst • Nodes via IPFS
+        </div>
+<div class="flex flex-wrap justify-center gap-sm md:gap-md">
+<a class="text-on-surface-variant font-label-mono text-label-mono hover:text-secondary underline decoration-secondary/30 transition-colors" href="#">analyst.eth</a>
+<a class="text-on-surface-variant font-label-mono text-label-mono hover:text-secondary underline decoration-secondary/30 transition-colors" href="#">Data Source</a>
+<a class="text-on-surface-variant font-label-mono text-label-mono hover:text-secondary underline decoration-secondary/30 transition-colors" href="#">Privacy</a>
+<span class="text-secondary font-label-mono text-label-mono">Network Status: Live</span>
+</div>
+</footer>
+<!-- Interactive Scripts -->
+<script>
+        // Typewriter Effect
+        const roles = ["Data Analyst", "Data Storyteller", "BI Developer"];
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typeTarget = document.getElementById('typewriter');
+        
+        function type() {
+            const currentRole = roles[roleIndex];
+            
+            if (isDeleting) {
+                typeTarget.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typeTarget.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+            }
+            
+            let typeSpeed = isDeleting ? 50 : 100;
+            
+            if (!isDeleting && charIndex === currentRole.length) {
+                typeSpeed = 2000; // Pause at end
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+                typeSpeed = 500; // Pause before new word
+            }
+            
+            setTimeout(type, typeSpeed);
+        }
+        
+        // Start typewriter
+        setTimeout(type, 1000);
+
+        // Simple Particle Network (Vanilla JS Canvas)
+        const canvas = document.getElementById('particle-canvas');
+        const ctx = canvas.getContext('2d');
+        let width, height;
+        let particles = [];
+
+        function resize() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        }
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * width;
+                this.y = Math.random() * height;
+                this.vx = (Math.random() - 0.5) * 0.5;
+                this.vy = (Math.random() - 0.5) * 0.5;
+                this.radius = Math.random() * 2 + 1;
+            }
+
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+
+                if (this.x < 0 || this.x > width) this.vx *= -1;
+                if (this.y < 0 || this.y > height) this.vy *= -1;
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(192, 193, 255, 0.3)'; // Primary color tint
+                ctx.fill();
+            }
+        }
+
+        for (let i = 0; i < 50; i++) {
+            particles.push(new Particle());
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, width, height);
+            
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].update();
+                particles[i].draw();
+                
+                // Draw lines between close particles
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    
+                    if (dist < 150) {
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.strokeStyle = `rgba(192, 193, 255, ${0.1 - dist/1500})`;
+                        ctx.stroke();
+                    }
+                }
+            }
+            
+            requestAnimationFrame(animate);
+        }
+        
+        animate();
+    </script>
+</body></html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About &amp; Skills Matrix | Synthetica Analyst</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=DM+Serif+Display&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#291800",
+                        "on-tertiary": "#452b00",
+                        "surface-tint": "#c0c1ff",
+                        "surface-container-high": "#292932",
+                        "on-secondary-fixed": "#00210d",
+                        "secondary-fixed-dim": "#4ce086",
+                        "tertiary-container": "#9d6600",
+                        "secondary-fixed": "#6dfda0",
+                        "surface-bright": "#393842",
+                        "primary-fixed": "#e1e0ff",
+                        "inverse-primary": "#474adb",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#633f00",
+                        "surface-container-lowest": "#0d0d16",
+                        "on-primary-fixed": "#05006c",
+                        "inverse-on-surface": "#303039",
+                        "on-surface-variant": "#c6c5d7",
+                        "on-secondary-container": "#003e1d",
+                        "tertiary-fixed-dim": "#ffb955",
+                        "inverse-surface": "#e4e1ed",
+                        "on-surface": "#e4e1ed",
+                        "primary-container": "#5b5fef",
+                        "surface-container-highest": "#34343d",
+                        "on-background": "#e4e1ed",
+                        "secondary-container": "#00b561",
+                        "on-primary-fixed-variant": "#2c2cc3",
+                        "on-secondary-fixed-variant": "#005229",
+                        "on-primary-container": "#f9f6ff",
+                        "background": "#13131b",
+                        "surface-container": "#1f1f28",
+                        "outline-variant": "#464555",
+                        "primary-fixed-dim": "#c0c1ff",
+                        "secondary": "#4ce086",
+                        "error": "#ffb4ab",
+                        "outline": "#908fa0",
+                        "surface-dim": "#13131b",
+                        "tertiary": "#ffb955",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-container": "#fff6ef",
+                        "on-secondary": "#00391a",
+                        "surface": "#13131b",
+                        "primary": "#c0c1ff",
+                        "on-error": "#690005",
+                        "surface-variant": "#34343d",
+                        "tertiary-fixed": "#ffddb4",
+                        "surface-container-low": "#1b1b23",
+                        "on-primary": "#0e00aa"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "xl": "80px",
+                        "lg": "48px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["DM Sans"],
+                        "body-lg": ["DM Sans"],
+                        "headline-lg-mobile": ["DM Sans"],
+                        "body-md": ["DM Sans"],
+                        "display-lg": ["DM Serif Display"],
+                        "display-md": ["DM Serif Display"],
+                        "label-sm": ["DM Sans"],
+                        "label-mono": ["DM Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "display-md": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                        "label-mono": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0F1117;
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(240, 100%, 70%, 0.1) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, hsla(150, 100%, 60%, 0.05) 0px, transparent 50%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: #e4e1ed;
+        }
+        
+        .glass-panel {
+            background: rgba(26, 29, 38, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass-button-secondary {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-button-secondary:hover {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(30px);
+        }
+
+        /* Radar Chart Polygon Animation */
+        @keyframes pulse-radar {
+            0% { fill-opacity: 0.3; stroke-width: 2; }
+            50% { fill-opacity: 0.4; stroke-width: 3; }
+            100% { fill-opacity: 0.3; stroke-width: 2; }
+        }
+        .radar-polygon {
+            animation: pulse-radar 4s infinite ease-in-out;
+        }
+        
+        /* Skill Ring Animation */
+        @keyframes dash {
+            to { stroke-dashoffset: 0; }
+        }
+        .progress-ring__circle {
+            transition: stroke-dashoffset 1s ease-out;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md text-on-surface antialiased overflow-x-hidden selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Shell -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-md py-sm rounded-full max-w-[1440px] mx-auto mt-base bg-surface-container/60 backdrop-blur-[32px] border border-white/10 shadow-2xl hidden md:flex">
+<div class="flex items-center gap-sm">
+<span class="font-display-md text-headline-lg text-primary tracking-tight">Synthetica</span>
+</div>
+<div class="flex gap-md">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Portfolio</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Case Studies</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#">Data Tools</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">About</a>
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-full font-label-mono text-label-mono hover:opacity-90 transition-opacity flex items-center gap-2">
+            Connect ENS
+            <img alt="ENS Avatar" class="w-6 h-6 rounded-full border border-white/20" data-alt="A small circular avatar image representing a digital identity. It features a subtle, abstract gradient of deep blues and purples, resembling a minimal Web3 identity icon. The lighting is soft and the aesthetic is clean and modern, fitting seamlessly into a dark mode interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP3-fgCEVyNuiskiDgCZEyvWAU5lT4wppQoIVVK__peJusLDk3MkUBo_llCajADm-sxH6Rsqk9_G1aeBqTx-ED0Fts8JrN5y1x4_0JRXnZaxeVGGWAa2loCIia-zgKuR2d-TauJc7iLukwskSAE_9mEqlrcm9ZK1j_segdkER5ZLONfO8_5YP7Rx2iSdPHfrrLXuJlgSIcXBsQcbXZnVbpgHPw5yX62HsCO8n8_poOdpA_18-J42dlcdTnxG6DeVGf2xCwYKNTueA"/>
+</button>
+</nav>
+<!-- Mobile TopNavBar (Simplified) -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-margin-mobile py-sm bg-surface-container/80 backdrop-blur-xl border-b border-white/10 md:hidden">
+<span class="font-display-md text-headline-lg-mobile text-primary tracking-tight">Synthetica</span>
+<button class="text-on-surface p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<main class="pt-[100px] md:pt-[120px] pb-lg px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto">
+<!-- Header Section -->
+<header class="mb-lg">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-sm">About &amp; Skills Matrix</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Bridging institutional data science with decentralized protocols. Specializing in high-fidelity analytics and interactive data visualization.
+            </p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Bio & Timeline (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-gutter">
+<!-- Professional Bio Glass Card -->
+<section class="glass-panel rounded-xl p-md">
+<div class="flex items-center gap-sm mb-md border-b border-white/10 pb-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">person</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Professional Profile</h2>
+</div>
+<div class="flex flex-col md:flex-row gap-md items-start">
+<img alt="Profile Abstract" class="w-full md:w-48 h-48 object-cover rounded-lg border border-white/10" data-alt="A stylized, abstract portrait representing a digital analyst. The image features a silhouette against a dark, moody background illuminated by cool neon cyan and indigo lights. Subtle geometric data patterns overlay the figure, emphasizing a highly technical, futuristic Web3 aesthetic consistent with a premium dark mode portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwsFXQLtkfXPzZAjMJZGXXWT-KRzvNGBvO0suT6J0XQSZWpiAjTztavSgCfD0YlSdlbDJyhAgHPEZWa1fqR_hPnmAyfWYsN1fBl_dTbAsAi9wx6APFzt8JrLyoU5KuDxyQAv9bOAcEziYiZXgkjqz10grIknTquVydKQ--LAX-YuVdyROqSdvLI0kpyst_XQNZBCwEtawWa-kD4lCrMOjATuXWrjQVa_ImhobxWzNw_QSEAWuAcz_tEURu0aWg8ywOQ2WlOUP2Ee0"/>
+<div class="flex-1">
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                                I am a Data Analyst and Visualization Engineer focused on the intersection of traditional finance and Web3 ecosystems. My work involves distilling complex, high-volume datasets into intuitive, interactive narratives that drive strategic decision-making.
+                            </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">
+                                Previously at global fintech firms, I now operate independently, leveraging decentralized infrastructure (IPFS, ENS) to host immutable analysis and open-source data models.
+                            </p>
+<div class="flex gap-sm">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-mono text-label-mono hover:opacity-90 transition-opacity flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                                    IPFS Resume
+                                </button>
+<button class="glass-button-secondary text-on-surface px-6 py-2 rounded-full font-label-mono text-label-mono flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">link</span>
+                                    analyst.eth
+                                </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Career Timeline -->
+<section class="glass-panel rounded-xl p-md">
+<div class="flex items-center gap-sm mb-lg border-b border-white/10 pb-sm">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">timeline</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Career Trajectory</h2>
+</div>
+<div class="relative border-l border-white/20 ml-4 pl-8 pb-4">
+<!-- Timeline Item 1 -->
+<div class="mb-lg relative">
+<div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-secondary border-4 border-surface-container-high"></div>
+<span class="font-label-mono text-label-mono text-secondary mb-1 block">2022 - Present</span>
+<h3 class="font-headline-lg text-[20px] leading-[28px] font-bold text-on-surface">Lead Data Scientist, Web3 Data Hub</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                                Architecting decentralized data pipelines and building public goods dashboards for DeFi protocols. Specialized in on-chain forensics and predictive modeling using Python and D3.js.
+                            </p>
+</div>
+<!-- Timeline Item 2 -->
+<div class="mb-lg relative">
+<div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-outline border-4 border-surface-container-high"></div>
+<span class="font-label-mono text-label-mono text-outline mb-1 block">2019 - 2022</span>
+<h3 class="font-headline-lg text-[20px] leading-[28px] font-bold text-on-surface">Senior Quantitative Analyst, FinTech Global</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                                Developed algorithmic trading models and risk assessment dashboards. Managed large-scale PostgreSQL databases and optimized complex queries for high-frequency trading data.
+                            </p>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative">
+<div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-outline border-4 border-surface-container-high"></div>
+<span class="font-label-mono text-label-mono text-outline mb-1 block">2016 - 2019</span>
+<h3 class="font-headline-lg text-[20px] leading-[28px] font-bold text-on-surface">Data Analyst, Institutional Insights</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                                Created automated reporting suites using Tableau and SQL. Focused on market trends analysis and visualizing consumer behavior data for enterprise clients.
+                            </p>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Skills & Radar (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-gutter">
+<!-- Domain Expertise Radar Chart -->
+<section class="glass-panel rounded-xl p-md h-[400px] flex flex-col">
+<div class="flex items-center gap-sm mb-md">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">radar</span>
+<h2 class="font-headline-lg text-[24px] leading-[32px] font-bold text-on-surface">Domain Expertise</h2>
+</div>
+<div class="flex-1 relative flex items-center justify-center">
+<!-- SVG Radar Chart Placeholder -->
+<svg class="overflow-visible" height="100%" viewbox="0 0 300 300" width="100%">
+<!-- Background Grid -->
+<polygon fill="none" points="150,20 270,85 270,215 150,280 30,215 30,85" stroke="rgba(255,255,255,0.1)" stroke-width="1"></polygon>
+<polygon fill="none" points="150,60 230,105 230,195 150,240 70,195 70,105" stroke="rgba(255,255,255,0.1)" stroke-width="1"></polygon>
+<polygon fill="none" points="150,100 190,125 190,175 150,200 110,175 110,125" stroke="rgba(255,255,255,0.1)" stroke-width="1"></polygon>
+<!-- Axes -->
+<line stroke="rgba(255,255,255,0.1)" stroke-width="1" x1="150" x2="150" y1="150" y2="20"></line>
+<line stroke="rgba(255,255,255,0.1)" stroke-width="1" x1="150" x2="270" y1="150" y2="85"></line>
+<line stroke="rgba(255,255,255,0.1)" stroke-width="1" x1="150" x2="270" y1="150" y2="215"></line>
+<line stroke="rgba(255,255,255,0.1)" stroke-width="1" x1="150" x2="150" y1="150" y2="280"></line>
+<line stroke="rgba(255,255,255,0.1)" stroke-width="1" x1="150" x2="30" y1="150" y2="215"></line>
+<line stroke="rgba(255,255,255,0.1)" stroke-width="1" x1="150" x2="30" y1="150" y2="85"></line>
+<!-- Labels -->
+<text class="font-label-mono text-[10px]" fill="#c6c5d7" text-anchor="middle" x="150" y="10">Python</text>
+<text class="font-label-mono text-[10px]" fill="#c6c5d7" text-anchor="start" x="280" y="85">SQL</text>
+<text class="font-label-mono text-[10px]" fill="#c6c5d7" text-anchor="start" x="280" y="215">Machine Learning</text>
+<text class="font-label-mono text-[10px]" fill="#c6c5d7" text-anchor="middle" x="150" y="295">Business Logic</text>
+<text class="font-label-mono text-[10px]" fill="#c6c5d7" text-anchor="end" x="20" y="215">Statistics</text>
+<text class="font-label-mono text-[10px]" fill="#c6c5d7" text-anchor="end" x="20" y="85">Data Viz</text>
+<!-- Data Polygon -->
+<polygon class="radar-polygon" fill="rgba(192, 193, 255, 0.3)" points="150,40 250,95 210,180 150,220 70,180 60,95" stroke="#c0c1ff" stroke-width="2"></polygon>
+</svg>
+</div>
+</section>
+<!-- Technical Proficiency Rings -->
+<section class="glass-panel rounded-xl p-md">
+<div class="flex items-center gap-sm mb-md border-b border-white/10 pb-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">code</span>
+<h2 class="font-headline-lg text-[24px] leading-[32px] font-bold text-on-surface">Core Stack</h2>
+</div>
+<div class="grid grid-cols-2 gap-y-6 gap-x-4">
+<!-- Skill 1 -->
+<div class="flex flex-col items-center">
+<div class="relative w-16 h-16 mb-2">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="40" stroke="rgba(255,255,255,0.1)" stroke-width="8"></circle>
+<circle class="progress-ring__circle" cx="50" cy="50" fill="transparent" r="40" stroke="#c0c1ff" stroke-dasharray="251.2" stroke-dashoffset="25.12" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center font-label-mono text-label-sm text-on-surface">90%</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">D3.js</span>
+</div>
+<!-- Skill 2 -->
+<div class="flex flex-col items-center">
+<div class="relative w-16 h-16 mb-2">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="40" stroke="rgba(255,255,255,0.1)" stroke-width="8"></circle>
+<circle class="progress-ring__circle" cx="50" cy="50" fill="transparent" r="40" stroke="#4ce086" stroke-dasharray="251.2" stroke-dashoffset="37.68" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center font-label-mono text-label-sm text-on-surface">85%</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">React</span>
+</div>
+<!-- Skill 3 -->
+<div class="flex flex-col items-center">
+<div class="relative w-16 h-16 mb-2">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="40" stroke="rgba(255,255,255,0.1)" stroke-width="8"></circle>
+<circle class="progress-ring__circle" cx="50" cy="50" fill="transparent" r="40" stroke="#ffb955" stroke-dasharray="251.2" stroke-dashoffset="12.56" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center font-label-mono text-label-sm text-on-surface">95%</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">PostgreSQL</span>
+</div>
+<!-- Skill 4 -->
+<div class="flex flex-col items-center">
+<div class="relative w-16 h-16 mb-2">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="40" stroke="rgba(255,255,255,0.1)" stroke-width="8"></circle>
+<circle class="progress-ring__circle" cx="50" cy="50" fill="transparent" r="40" stroke="#c0c1ff" stroke-dasharray="251.2" stroke-dashoffset="50.24" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center font-label-mono text-label-sm text-on-surface">80%</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Web3.py</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-lg px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-md bg-background/80 backdrop-blur-xl border-t border-outline-variant/30 mt-xl font-label-mono text-label-mono text-on-surface-variant">
+<div class="flex items-center gap-sm">
+<span>2024 Synthetica Analyst • Nodes via IPFS</span>
+</div>
+<div class="flex gap-md">
+<a class="hover:text-secondary underline decoration-secondary/30 opacity-80 hover:opacity-100 transition-opacity" href="#">analyst.eth</a>
+<a class="hover:text-secondary underline decoration-secondary/30 opacity-80 hover:opacity-100 transition-opacity" href="#">Data Source</a>
+<a class="hover:text-secondary underline decoration-secondary/30 opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy</a>
+<span class="text-secondary opacity-80 hover:opacity-100 transition-opacity flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                Network Status: Live
+            </span>
+</div>
+</footer>
+<script>
+        // Trigger animations on load
+        document.addEventListener('DOMContentLoaded', () => {
+            // Animate progress rings
+            const rings = document.querySelectorAll('.progress-ring__circle');
+            rings.forEach(ring => {
+                // Read the target dashoffset from the HTML attribute, reset it to max, then animate to target
+                const targetOffset = ring.getAttribute('stroke-dashoffset');
+                ring.style.strokeDashoffset = '251.2'; // Start at 0% (circumference)
+                
+                setTimeout(() => {
+                    ring.style.strokeDashoffset = targetOffset;
+                }, 100);
+            });
+        });
+    </script>
+</body></html>
